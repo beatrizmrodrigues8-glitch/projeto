@@ -1,0 +1,44 @@
+.card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    border-radius: 8px;
+  }
+  
+  .card:hover {
+    transform: scale(1.02);
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.15);
+  }
+  
+  .card-title {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #333;
+  }
+  
+  .card-text {
+    font-size: 0.95rem;
+    color: #555;
+  }
+  
+  .badge {
+    font-size: 0.8rem;
+    padding: 6px 10px;
+    border-radius: 12px;
+  }
+  
+  .bg-success {
+    background-color: #28a745;
+  }
+  
+  .bg-secondary {
+    background-color: #6c757d;
+  }
+  
+  .container {
+    max-width: 1200px;
+  }
+  
+  h2 {
+    font-weight: 600;
+    color: #2c3e50;
+  }
+  

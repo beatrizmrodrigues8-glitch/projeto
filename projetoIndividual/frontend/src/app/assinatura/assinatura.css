@@ -1,0 +1,81 @@
+
+body{
+  background-color: #b8d9f8;
+}
+
+.assinatura-container {
+    margin-top: 5%;
+  }
+  
+  .plano-card {
+    background-color: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    padding: 40px 30px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .plano-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  }
+  
+  .plano-nome {
+    color: #ff8c00;
+    font-size: 2rem;
+    font-weight: 700;
+  }
+  
+  .plano-publico {
+    font-size: 1.1rem;
+    color: #555;
+    margin-bottom: 15px;
+  }
+  
+  .plano-descricao {
+    list-style: none;
+    padding-left: 0;
+    margin-bottom: 20px;
+  }
+  
+  .plano-descricao li {
+    margin-bottom: 8px;
+    font-size: 1rem;
+    color: #333;
+    position: relative;
+    padding-left: 20px;
+  }
+  
+  .plano-descricao li::before {
+    content: "✔";
+    position: absolute;
+    left: 0;
+    color: #ff8c00;
+  }
+  
+  .plano-preco {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #222;
+  }
+  
+  .plano-img {
+    max-width: 80%;
+    border-radius: 15px;
+    transition: transform 0.3s ease;
+  }
+  
+  .plano-img:hover {
+    transform: scale(1.05);
+  }
+  
+  .btn-primary {
+    background-color: #ff8c00;
+    border: none;
+  }
+  
+  .btn-primary:hover {
+    background-color: #e67c00;
+  }
+  
